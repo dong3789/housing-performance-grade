@@ -14,7 +14,7 @@
   "type": "commonjs",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
     "better-sqlite3": "^12.6.2",
     "cheerio": "^1.2.0",
     "express": "^5.2.1",
